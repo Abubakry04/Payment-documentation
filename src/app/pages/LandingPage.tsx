@@ -101,12 +101,6 @@ function payBill() {
       window.location.href =
         '/success?ref=' + response.txnRef;
     },
-    onClose: () => {
-      console.log('closed');
-    },
-    onError: (error) => {
-      console.error(error);
-    }
   });
 }`}</code>
               </pre>

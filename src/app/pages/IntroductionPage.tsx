@@ -184,7 +184,7 @@ export default function IntroductionPage() {
             Load the Hosted script once, then instantiate the checkout wizard dynamically from the browser.
           </p>
           <CodeBlock
-            code={`<script src="https://apigateway-test.egolepay.com/pulsebridge-sdk.js"></script>
+            code={`<script src="hhttps://apigateway-test.egolepay.com/pulsebridge-standard.js"></script>
 
 <button onclick="startPayment()">Pay Bill</button>
 

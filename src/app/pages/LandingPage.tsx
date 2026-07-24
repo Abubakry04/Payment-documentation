@@ -86,7 +86,7 @@ export default function LandingPage() {
                 </div>
               </div>
               <pre className="mt-4 overflow-x-auto text-sm leading-7 text-[#F4EEE5]">
-                <code>{`<script src="https://apigateway-test.egolepay.com/pulsebridge-sdk.js"></script>
+                <code>{`<script src="hhttps://apigateway-test.egolepay.com/pulsebridge-standard.js"></script>
 
 function payBill() {
   const payment = new InlineJS({

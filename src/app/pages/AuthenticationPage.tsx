@@ -19,7 +19,7 @@ export default function AuthenticationPage() {
           <p className="text-muted-foreground mb-4">
             EgolePay currently documents two SDK key prefixes:
           </p>
-          
+
           <div className="grid gap-4 md:grid-cols-2 mb-6">
             <div className="p-4 rounded-xl border border-border bg-card">
               <div className="flex items-center gap-2 mb-2">
@@ -58,13 +58,13 @@ export default function AuthenticationPage() {
           <p className="text-muted-foreground mb-4">
             Pass your EgolePay key and credentials directly into the checkout configuration:
           </p>
-          <CodeBlock 
+          <CodeBlock
             code={`const payment = new InlineJS({
   merchantId: '22C811B4-EF62-*******************',
   apiKey: 'sk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
   secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
   uGuid: '12345',
-  type: 'WebGuid',
+  
   txnRef: 'SCP43202660440414',
   amount: 75295.50,
   email: 'customer@example.com'
@@ -78,7 +78,7 @@ export default function AuthenticationPage() {
           <p className="text-muted-foreground mb-4">
             The SDK picks the correct backend automatically from the key prefix.
           </p>
-          
+
           <div className="rounded-xl border border-border overflow-hidden">
             <table className="w-full">
               <thead className="bg-muted/50">

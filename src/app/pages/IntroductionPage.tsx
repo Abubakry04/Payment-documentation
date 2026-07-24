@@ -198,7 +198,7 @@ export default function IntroductionPage() {
       apiKey: 'sk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
       secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
       uGuid: '12345',       // Egole Wallet ID
-      type: 'WebGuid',      // Integration type
+            
       
       // 💰 Transaction Details
       txnRef: 'SCP43202660440414',  // Unique transaction reference

@@ -96,7 +96,7 @@ export const apiEndpoints: ApiEndpoint[] = [
       secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
       uGuid: '12345',
       txnRef: 'SCP43202660440414',
-      type: 'WebGuid',
+      
       amount: 75295.50,
       email: 'customer@example.com',
       currency: 'NGN',
@@ -132,7 +132,7 @@ export const apiEndpoints: ApiEndpoint[] = [
       secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
       uGuid: '12345',
       txnRef: 'SCP43202660440414',
-      type: 'WebGuid',
+      
       amount: 75295.50,
       email: 'customer@example.com',
       onSuccess: function (response) {
@@ -248,7 +248,7 @@ export const apiEndpoints: ApiEndpoint[] = [
     secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
     uGuid: '12345',
     txnRef: 'SCP43202660440414',
-    type: 'WebGuid',
+    
     amount: 75295.50,
     email: 'customer@example.com',
     onSuccess: (res) => {
@@ -298,7 +298,7 @@ export const apiEndpoints: ApiEndpoint[] = [
   secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
   uGuid: '12345',
   txnRef: 'SCP43202660440414',
-  type: 'WebGuid',
+  
   amount: 75295.50,
   email: 'customer@example.com',
   onSuccess: function (response) {
@@ -396,7 +396,7 @@ function PaymentButton({ txnRef, amount, email, onSuccess, onError, onClose }) {
       secretKey: process.env.REACT_APP_EGOLEPAY_SECRET_KEY,
       uGuid: '12345',
       txnRef,
-      type: 'WebGuid',
+      
       amount,
       email,
       onSuccess,
@@ -493,7 +493,7 @@ export default {
         secretKey: process.env.VUE_APP_EGOLEPAY_SECRET_KEY,
         uGuid: '12345',
         txnRef: this.txnRef,
-        type: 'WebGuid',
+        
         amount: this.amount,
         email: this.email,
         onSuccess: (response) => {
@@ -592,7 +592,7 @@ export class PaymentComponent {
       secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
       uGuid: '12345',
       txnRef: this.txnRef,
-      type: 'WebGuid',
+      
       amount: this.amount,
       email: this.email,
       onSuccess: (response: unknown) => {

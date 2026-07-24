@@ -96,7 +96,6 @@ export const apiEndpoints: ApiEndpoint[] = [
       secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
       uGuid: '12345',
       txnRef: 'SCP43202660440414',
-      
       amount: 75295.50,
       email: 'customer@example.com',
       currency: 'NGN',
@@ -104,12 +103,6 @@ export const apiEndpoints: ApiEndpoint[] = [
       onSuccess: function (response) {
         console.log('onSuccess', response);
       },
-      onClose: function (info) {
-        console.log('onClose');
-      },
-      onError: function (error) {
-        console.log('onError', error);
-      }
     });
   }
 </script>`,

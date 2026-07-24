@@ -64,8 +64,8 @@ export const apiEndpoints: ApiEndpoint[] = [
     title: 'Include SDK',
     description: 'Load the hosted PulseBridge checkout script on any page where you want to open the payment modal.',
     method: 'SDK',
-    route: '<script src="hhttps://apigateway-test.egolepay.com/pulsebridge-standard.js"></script>',
-    copyValue: '<script src="hhttps://apigateway-test.egolepay.com/pulsebridge-standard.js"></script>',
+    route: '<script src="https://stage-bridge.egolepay.com/pulsebridge-standard.js"></script>',
+    copyValue: '<script src="https://stage-bridge.egolepay.com/pulsebridge-standard.js"></script>',
     authenticationRequired: false,
     requestHeadersTitle: 'SDK Details',
     requestHeaders: [
@@ -84,7 +84,7 @@ export const apiEndpoints: ApiEndpoint[] = [
     ],
     sampleRequestTitle: 'Embed Example',
     sampleRequestLanguage: 'html',
-    sampleRequest: `<script src="hhttps://apigateway-test.egolepay.com/pulsebridge-standard.js"></script>
+    sampleRequest: `<script src="https://stage-bridge.egolepay.com/pulsebridge-standard.js"></script>
 
 <button onclick="startPayment()">Pay Bill</button>
 
@@ -120,7 +120,7 @@ export const apiEndpoints: ApiEndpoint[] = [
           id: 'standard-html',
           label: 'HTML Page',
           language: 'html',
-          code: `<script src="hhttps://apigateway-test.egolepay.com/pulsebridge-standard.js"></script>
+          code: `<script src="https://stage-bridge.egolepay.com/pulsebridge-standard.js"></script>
 
 <button onclick="startPayment()">Pay Bill</button>
 
@@ -146,7 +146,7 @@ export const apiEndpoints: ApiEndpoint[] = [
           id: 'deferred-script',
           label: 'Deferred Load',
           language: 'html',
-          code: `<script defer src="hhttps://apigateway-test.egolepay.com/pulsebridge-standard.js"></script>
+          code: `<script defer src="hhttps://stage-bridge.egolepay.com/pulsebridge-standard.js"></script>
 
 <button id="pay-button">Pay Bill</button>
 

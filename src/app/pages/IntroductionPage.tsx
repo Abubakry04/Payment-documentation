@@ -98,8 +98,8 @@ export default function IntroductionPage() {
                     key={idx}
                     onClick={() => setActiveStep(idx)}
                     className={`flex-1 min-w-[150px] flex items-center justify-center gap-2 py-4 px-3 text-sm font-medium border-b-2 transition-all ${isActive
-                        ? 'border-[#FF8000] text-[#FF8000] bg-background/50'
-                        : 'border-transparent text-muted-foreground hover:text-foreground hover:bg-muted/50'
+                      ? 'border-[#FF8000] text-[#FF8000] bg-background/50'
+                      : 'border-transparent text-muted-foreground hover:text-foreground hover:bg-muted/50'
                       }`}
                   >
                     <StepIcon className="w-4 h-4" />
@@ -256,6 +256,7 @@ export default function IntroductionPage() {
             </div>
           </div>
         </section>
+
 
         <section id="where-next">
           <h2>Where to Next</h2>

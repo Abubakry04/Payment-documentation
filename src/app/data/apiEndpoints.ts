@@ -393,8 +393,7 @@ function PaymentButton({ txnRef, amount, email, onSuccess, onError, onClose }) {
       amount,
       email,
       onSuccess,
-      onError: onError || ((err) => console.log('Error', err)),
-      onClose: onClose || (() => console.log('onClose'))
+      
     });
   };
 
@@ -486,21 +485,12 @@ export default {
         secretKey: process.env.VUE_APP_EGOLEPAY_SECRET_KEY,
         uGuid: '12345',
         txnRef: this.txnRef,
-        
         amount: this.amount,
         email: this.email,
         onSuccess: (response) => {
           this.loading = false;
           this.$emit('success', response);
         },
-        onError: (error) => {
-          this.loading = false;
-          this.$emit('error', error);
-        },
-        onClose: () => {
-          this.loading = false;
-          this.$emit('close');
-        }
       });
     }
   }
@@ -585,21 +575,12 @@ export class PaymentComponent {
       secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
       uGuid: '12345',
       txnRef: this.txnRef,
-      
       amount: this.amount,
       email: this.email,
       onSuccess: (response: unknown) => {
         this.loading = false;
         this.success.emit(response);
       },
-      onError: (err: unknown) => {
-        this.loading = false;
-        this.error.emit(err);
-      },
-      onClose: () => {
-        this.loading = false;
-        this.close.emit();
-      }
     });
   }
 }`,

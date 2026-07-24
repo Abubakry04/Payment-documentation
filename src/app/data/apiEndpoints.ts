@@ -159,7 +159,7 @@ export const apiEndpoints: ApiEndpoint[] = [
         secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
         uGuid: '12345',
         txnRef: 'SCP43202660440414',
-        type: 'WebGuid',
+      
         amount: 75295.50,
         email: 'customer@example.com',
         onSuccess: function (response) {
@@ -186,7 +186,7 @@ export const apiEndpoints: ApiEndpoint[] = [
   apiKey: 'sk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
   secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
   uGuid: '12345',
-  type: 'WebGuid',
+  
   txnRef: 'SCP43202660440414',
   amount: 75295.50,
   email: 'customer@example.com'
@@ -213,7 +213,6 @@ export const apiEndpoints: ApiEndpoint[] = [
     apiKey: 'sk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
     secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
     uGuid: '12345',
-    type: 'WebGuid',
     txnRef: 'SCP43202660440414',
     amount: 75295.50,
     email: 'customer@example.com',
@@ -223,13 +222,6 @@ export const apiEndpoints: ApiEndpoint[] = [
       console.log('onSuccess', response);
       window.location.href = '/success?ref=' + response.transactionReference;
     },
-    onClose: function (info) {
-      console.log('onClose');
-    },
-    onError: function (error) {
-      console.error('onError', error);
-      alert(error.message);
-    }
   });
 }`,
     sampleResponseTitle: 'Success Payload',

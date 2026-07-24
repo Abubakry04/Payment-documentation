@@ -95,7 +95,6 @@ function payBill() {
     secretKey: 'pk_test_xxxxxxxxxxxxxxxxxxxxxxxxxxx',
     uGuid: '12345',
     txnRef: 'SCP43202660440414',
-    type: 'WebGuid',
     amount: 75295.50,
     email: 'customer@example.com',
     onSuccess: (response) => {

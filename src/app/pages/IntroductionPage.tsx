@@ -214,12 +214,6 @@ export default function IntroductionPage() {
         console.log('onSuccess', response);
         paymentSuccessfullyCompleted = true;
       },
-      onClose: function (info) {
-        console.log("onClose");
-      },
-      onError: function (error) {
-        console.log('Error', error);
-      }
     });
   }
 </script>`}
